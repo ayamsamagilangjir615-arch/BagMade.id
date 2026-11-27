@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BagMade.id</title>
+    <meta name="referrer" content="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Produk.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="brand-link">
+                <img src="C:\Users\ASUS\Downloads\Code_Generated_Image.png" class="nav-logo-circle" alt="BagMade.id">
+                <span class="brand-text">BagMade.id</span>
+            </div>
+
+            <div class="nav-search">
+                <img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 213242.png" alt="Cari" class="nav-search-icon">
+                <input type="text" id="searchInput" placeholder="Cari di BagMade.id">
+            </div>
+
+            <div class="nav-right">
+                <a href="Beranda.html" class="nav-item">Beranda</a>
+                <a href="Produk.html" class="nav-item">Daftar Produk</a>
+                <a href="Keranjang.html" class="nav-cart-btn" id="navCartBtn" title="Keranjang">
+                    <img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 204510.png" alt="Keranjang" width="33" height="33" class="keranjang">
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+
+                <div class="profile-dropdown-wrap" id="profileDropdownWrap">
+                    <div class="nav-profile" id="navProfileTrigger">
+                        <img src="C:\Users\ASUS\Downloads\e9fde9d9d7501bd9e499371c3b7281c378960a49.jpg" alt="Profil" class="nav-avatar" id="navAvatarTop">
+                        <span class="user" id="navShortUser"></span>
+                    </div>
+
+                    <div class="profile-dropdown-menu" id="profileDropdownMenu">
+                        <div class="dropdown-user-box">
+                            <img src="C:\Users\ASUS\Downloads\e9fde9d9d7501bd9e499371c3b7281c378960a49.jpg" alt="Profil" class="nav-avatar large" id="navAvatarDropdown">
+                            <span id="navFullUser">finsyaabayuubayuuubsi</span>
+                        </div>
+
+                        <a href="Riwayat.html" class="dropdown-item">
+                            <img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 215331.png" alt="Riwayat Transaksi">
+                            <span>Riwayat Transaksi</span>
+                        </a>
+
+                        <a href="Profil.html" class="dropdown-item">
+                            <img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 215345.png" alt="Edit Profil">
+                            <span>Edit Profil</span>
+                        </a>
+
+                        <a href="Web.html" class="dropdown-item" id="btnLogout">
+                            <img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 215401.png" alt="Log Out">
+                            <span>Log Out</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop"></div>
+
+    <main class="page-wrap">
+        <div class="category-row" id="categoryTabs">
+            <button type="button" class="cat-pill active" data-category="Tas Jinjing">Tas Jinjing</button>
+            <button type="button" class="cat-pill" data-category="Tas Selempang">Tas Selempang</button>
+            <button type="button" class="cat-pill" data-category="Tas Tangan">Tas Tangan</button>
+            <button type="button" class="cat-pill" data-category="Tas Rajut">Tas Rajut</button>
+        </div>
+
+        <div class="catalog-grid-5x2" id="productGrid">
+            <!-- ==================== TAS JINJING (Halaman 1: prod_1 - prod_10) ==================== -->
+            <div class="v-card" data-id="prod_1" onclick="goToDetail('prod_1')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\9d901789c8a42fe64fe6bd0ee1c9b2015c3579dd.jpg" alt="Tas Jinjing Unisex Duffle Bag Design - Seri 1.1 (Hitam)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_1')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_1')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_2" onclick="goToDetail('prod_2')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\e02261ffd9ef9a3d79206043d438e41de4479f53.jpg" alt="Tas Jinjing Classic Leather Edition - Seri 1.2 (Abu-Abu)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_2')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_2')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_3" onclick="goToDetail('prod_3')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\7682ef330ba6bad170192e1b9ee98d950f428ba9.png" alt="Tas Jinjing Casual Travel Series - Seri 1.3 (Merah)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_3')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_3')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_4" onclick="goToDetail('prod_4')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\854b14146e0dc260fecf8d67496f3182dbfe8224.png" alt="Tas Jinjing Minimalist Daily Carry - Seri 1.4 (Cream)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_4')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_4')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_5" onclick="goToDetail('prod_5')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\b5f0b89c72f10973cec5148aa7491ce667807bd4.png" alt="Tas Jinjing Vintage Handcrafted - Seri 1.5 (Hijau Tua)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_5')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_5')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_6" onclick="goToDetail('prod_6')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\a3cbb0668ae52afb4b859d8b3e5f7548bf65d424.jpg" alt="Tas Jinjing Urban Signature Style - Seri 1.6 (Beige)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_6')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_6')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_7" onclick="goToDetail('prod_7')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\9db8b6d866cb9ef5b50257e7248f7e6176c84523.jpg" alt="Tas Jinjing Premium Eco Canvas - Seri 1.7 (Cokelat)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_7')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_7')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_8" onclick="goToDetail('prod_8')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\ea200e7ab11ddde807be73153db3200cb854f2e0.png" alt="Tas Jinjing Modern Chic Collection - Seri 1.8 (Silver)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_8')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_8')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_9" onclick="goToDetail('prod_9')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\c620895470fae447788c225ac1723cc5ade8bb99.jpg" alt="Tas Jinjing Heritage Woven Edition - Seri 1.9 (Merah Muda)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_9')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_9')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_10" onclick="goToDetail('prod_10')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\c620895470fae447788c225ac1723cc5ade8bb99 (2).jpg" alt="Tas Jinjing Executive Tote Series - Seri 1.10 (Navy)"></div>
+                    <p class="v-title">Tas Jinjing Unisex Duffle Bag Design.....</p>
+                    <div class="v-meta"><span>Rp 299.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_10')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_10')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <!-- ==================== TAS SELEMPANG (Halaman 1: prod_41 - prod_50) ==================== -->
+            <div class="v-card" data-id="prod_41" onclick="goToDetail('prod_41')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\5f3e56c40505ab4212e9a4623278891095d3f43f.png" alt="Tas Selempang Unisex Duffle Bag Design - Seri 1.1 (Hitam)"></div>
+                    <p class="v-title">Tas Selempang Unisex Duffle Bag Design H1-1.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 28</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_41')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_41')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_42" onclick="goToDetail('prod_42')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\dec945d4ba1ac9c61e25a2a1b9bd57db52c22ef2.png" alt="Tas Selempang Classic Leather Edition - Seri 1.2 (Abu-Abu)"></div>
+                    <p class="v-title">Tas Selempang Classic Leather Edition H1-2.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 27</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_42')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_42')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_43" onclick="goToDetail('prod_43')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\de3ff8cde99faea6b9d82bc43db30f262e975620.png" alt="Tas Selempang Casual Travel Series - Seri 1.3 (Merah)"></div>
+                    <p class="v-title">Tas Selempang Casual Travel Series H1-3.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 26</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_43')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_43')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_44" onclick="goToDetail('prod_44')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\da842348aedf4412937495a925897b6662270fbf.png" alt="Tas Selempang Minimalist Daily Carry - Seri 1.4 (Cream)"></div>
+                    <p class="v-title">Tas Selempang Minimalist Daily Carry H1-4.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 25</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_44')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_44')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_45" onclick="goToDetail('prod_45')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\c620895470fae447788c225ac1723cc5ade8bb99 (1).jpg" alt="Tas Selempang Vintage Handcrafted - Seri 1.5 (Hijau Tua)"></div>
+                    <p class="v-title">Tas Selempang Vintage Handcrafted H1-5.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 24</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_45')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_45')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_46" onclick="goToDetail('prod_46')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\3353b2abcb67876766fc97a76a85987ba6bdd57e.png" alt="Tas Selempang Urban Signature Style - Seri 1.6 (Beige)"></div>
+                    <p class="v-title">Tas Selempang Urban Signature Style H1-6.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 23</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_46')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_46')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_47" onclick="goToDetail('prod_47')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\cd1d794e9f0bb8cda572fe0f48ce6d99a2fb3f9c.jpg" alt="Tas Selempang Premium Eco Canvas - Seri 1.7 (Cokelat)"></div>
+                    <p class="v-title">Tas Selempang Premium Eco Canvas H1-7.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 22</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_47')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_47')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_48" onclick="goToDetail('prod_48')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\5db48e4f9283cc451b5648129284f1148d5e00e8.png" alt="Tas Selempang Modern Chic Collection - Seri 1.8 (Silver)"></div>
+                    <p class="v-title">Tas Selempang Modern Chic Collection H1-8.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 21</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_48')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_48')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_49" onclick="goToDetail('prod_49')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\953d29bc2fc94abe4005f0e217a5ead744317628.png" alt="Tas Selempang Heritage Woven Edition - Seri 1.9 (Merah Muda)"></div>
+                    <p class="v-title">Tas Selempang Heritage Woven Edition H1-9.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_49')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_49')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_50" onclick="goToDetail('prod_50')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\c620895470fae447788c225ac1723cc5ade8bb99 (2).jpg" alt="Tas Selempang Executive Tote Series - Seri 1.10 (Navy)"></div>
+                    <p class="v-title">Tas Selempang Executive Tote Series H1-10.....</p>
+                    <div class="v-meta"><span>Rp 309.000</span><span>Stok : 29</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_50')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_50')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <!-- ==================== TAS TANGAN (Halaman 1: prod_81 - prod_90) ==================== -->
+            <div class="v-card" data-id="prod_81" onclick="goToDetail('prod_81')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\42ec63fbb0e2afdd554bb5731c5c83e30cd12629.jpg" alt="Tas Tangan Unisex Duffle Bag Design - Seri 1.1 (Hitam)"></div>
+                    <p class="v-title">Tas Tangan Unisex Duffle Bag Design H1-1.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 28</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_81')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_81')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_82" onclick="goToDetail('prod_82')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\8d5b33b347ac36caa74a15cb7308c3bb5d0b31b0 (1).png" alt="Tas Tangan Classic Leather Edition - Seri 1.2 (Abu-Abu)"></div>
+                    <p class="v-title">Tas Tangan Classic Leather Edition H1-2.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 27</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_82')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_82')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_83" onclick="goToDetail('prod_83')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\703d10341bb87ffc69979cc7317192663844f0db (1).png" alt="Tas Tangan Casual Travel Series - Seri 1.3 (Merah)"></div>
+                    <p class="v-title">Tas Tangan Casual Travel Series H1-3.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 26</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_83')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_83')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_84" onclick="goToDetail('prod_84')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\2b515f9cd7f87d3813b9a5b7953b382bb5436d3f (1).png" alt="Tas Tangan Minimalist Daily Carry - Seri 1.4 (Cream)"></div>
+                    <p class="v-title">Tas Tangan Minimalist Daily Carry H1-4.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 25</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_84')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_84')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_85" onclick="goToDetail('prod_85')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\7e9e63e4554242bde43a647cc507d41ef4461db9 (1).jpg" alt="Tas Tangan Vintage Handcrafted - Seri 1.5 (Hijau Tua)"></div>
+                    <p class="v-title">Tas Tangan Vintage Handcrafted H1-5.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 24</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_85')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_85')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_86" onclick="goToDetail('prod_86')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\fee641cf9ca84b7ef8705a20da38d4e86892bfa6.png" alt="Tas Tangan Urban Signature Style - Seri 1.6 (Beige)"></div>
+                    <p class="v-title">Tas Tangan Urban Signature Style H1-6.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 23</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_86')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_86')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_87" onclick="goToDetail('prod_87')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\e8cbe396f290f1183c9422b41f56db186710c250.png" alt="Tas Tangan Premium Eco Canvas - Seri 1.7 (Cokelat)"></div>
+                    <p class="v-title">Tas Tangan Premium Eco Canvas H1-7.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 22</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_87')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_87')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_88" onclick="goToDetail('prod_88')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\1446b3285f7b3783649c433ea093b036447c5593.png" alt="Tas Tangan Modern Chic Collection - Seri 1.8 (Silver)"></div>
+                    <p class="v-title">Tas Tangan Modern Chic Collection H1-8.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 21</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_88')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_88')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_89" onclick="goToDetail('prod_89')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\62b89efde2d072e6c8e126f1c8ac0f04ecc37330.png" alt="Tas Tangan Heritage Woven Edition - Seri 1.9 (Merah Muda)"></div>
+                    <p class="v-title">Tas Tangan Heritage Woven Edition H1-9.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_89')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_89')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_90" onclick="goToDetail('prod_90')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\c620895470fae447788c225ac1723cc5ade8bb99 (3).jpg" alt="Tas Tangan Executive Tote Series - Seri 1.10 (Navy)"></div>
+                    <p class="v-title">Tas Tangan Executive Tote Series H1-10.....</p>
+                    <div class="v-meta"><span>Rp 319.000</span><span>Stok : 29</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_90')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_90')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <!-- ==================== TAS RAJUT (Halaman 1: prod_121 - prod_130) ==================== -->
+            <div class="v-card" data-id="prod_121" onclick="goToDetail('prod_121')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\201798b03d1d115bf64001e2b9eb25d17201cef6.png" alt="Tas Rajut Unisex Duffle Bag Design - Seri 1.1 (Hitam)"></div>
+                    <p class="v-title">Tas Rajut Unisex Duffle Bag Design H1-1.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 28</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_121')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_121')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_122" onclick="goToDetail('prod_122')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\406ac2198ff3147546a5913d40c281b851078952 (2).png" alt="Tas Rajut Classic Leather Edition - Seri 1.2 (Abu-Abu)"></div>
+                    <p class="v-title">Tas Rajut Classic Leather Edition H1-2.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 27</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_122')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_122')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_123" onclick="goToDetail('prod_123')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\5eefc6d4fe1f08c631c859e8595b2898f0395bc6.png" alt="Tas Rajut Casual Travel Series - Seri 1.3 (Merah)"></div>
+                    <p class="v-title">Tas Rajut Casual Travel Series H1-3.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 26</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_123')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_123')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_124" onclick="goToDetail('prod_124')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\def810826436d6ab0e30c43679b54cdb9e10ea87.png" alt="Tas Rajut Minimalist Daily Carry - Seri 1.4 (Cream)"></div>
+                    <p class="v-title">Tas Rajut Minimalist Daily Carry H1-4.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 25</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_124')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_124')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_125" onclick="goToDetail('prod_125')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\fe09e21d7059b9d1cb2863d0ee66e00029ad3f93.png" alt="Tas Rajut Vintage Handcrafted - Seri 1.5 (Hijau Tua)"></div>
+                    <p class="v-title">Tas Rajut Vintage Handcrafted H1-5.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 24</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_125')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_125')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_126" onclick="goToDetail('prod_126')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\eaaca7541442662343736c7472642ac5043a80e8.jpg" alt="Tas Rajut Urban Signature Style - Seri 1.6 (Beige)"></div>
+                    <p class="v-title">Tas Rajut Urban Signature Style H1-6.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 23</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_126')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_126')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_127" onclick="goToDetail('prod_127')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\dffc9d90c2665fed5c73bb322634a6b1e32e698a.png" alt="Tas Rajut Premium Eco Canvas - Seri 1.7 (Cokelat)"></div>
+                    <p class="v-title">Tas Rajut Premium Eco Canvas H1-7.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 22</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_127')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_127')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_128" onclick="goToDetail('prod_128')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\3e4975c90384436f3001351ebe8463c3c9815b6e.png" alt="Tas Rajut Modern Chic Collection - Seri 1.8 (Silver)"></div>
+                    <p class="v-title">Tas Rajut Modern Chic Collection H1-8.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 21</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_128')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_128')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_129" onclick="goToDetail('prod_129')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\54907582112a757ead9390610c7a9c6c49e4bc18.png" alt="Tas Rajut Heritage Woven Edition - Seri 1.9 (Merah Muda)"></div>
+                    <p class="v-title">Tas Rajut Heritage Woven Edition H1-9.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 30</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_129')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_129')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+
+            <div class="v-card" data-id="prod_130" onclick="goToDetail('prod_130')">
+                <div>
+                    <div class="v-img-holder"><img src="C:\Users\ASUS\Downloads\c620895470fae447788c225ac1723cc5ade8bb99 (4).jpg" alt="Tas Rajut Executive Tote Series - Seri 1.10 (Navy)"></div>
+                    <p class="v-title">Tas Rajut Executive Tote Series H1-10.....</p>
+                    <div class="v-meta"><span>Rp 329.000</span><span>Stok : 29</span></div>
+                </div>
+                <div class="v-actions">
+                    <button type="button" class="btn-v-buy" onclick="event.stopPropagation(); buyDirect('prod_130')">Beli Sekarang</button>
+                    <button type="button" class="btn-v-cart" onclick="event.stopPropagation(); addProductToCart(this, 'prod_130')" title="Tambah ke Keranjang"><img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-11-25 212137.png" alt="Keranjang"></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pagination-row" id="paginationBar">
+            <span class="pagination-text" id="pageInfo">Menampilkan 1-10 dari 40 Produk</span>
+            <div class="pagination-pill">
+                <button type="button" class="pg-arrow" id="prevPage">&lt;</button>
+                <button type="button" class="pg-num active" data-page="1">1</button>
+                <button type="button" class="pg-num" data-page="2">2</button>
+                <button type="button" class="pg-num" data-page="3">3</button>
+                <button type="button" class="pg-num" data-page="4">4</button>
+                <button type="button" class="pg-arrow" id="nextPage">&gt;</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="toastContainer" class="toast-container"></div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col-brand">
+                <div class="footer-brand-header">
+                    <div class="footer-logo-wrapper">
+                        <img src="C:\Users\ASUS\Downloads\Code_Generated_Image.png" class="footer-logo" width="28" height="28" alt="BagMade.ID">
+                    </div>
+                    <span class="footer-brand-name">BagMade.ID</span>
+                </div>
+                <p class="footer-description">
+                    Sentuhan dalam kemewahan modern. Karya seni handmade terbaik yang dirancang khusus untuk menemani momen berharga Anda.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">TAUTAN CEPAT</h4>
+                <ul class="footer-links">
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                    <li><a href="#">Syarat &amp; Ketentuan</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">IKUTI KAMI</h4>
+                <div class="social-icons">
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTFAWrdzvuur__Yk5RF9nPtvi7a5LCAC0zqLLhJL0YCQ&s=10" class="footer-logo-social" alt="Sosial 1"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQECDRUDMJ7kmDVTxihLNoqtAmxr7Gq2V35hs3sns-owA&s=10" class="footer-logo-social" alt="Sosial 2"></a>
+                    <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu7lBjcc0Yir2hwYUaWKjFSeEKInht9UiwX29uoxACcg&s=10" class="footer-logo-social" alt="Sosial 3"></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">HUBUNGI KAMI</h4>
+                <ul class="contact-info">
+                    <li class="contact-item">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvOE79KGILeKpI_RWoeOgh6xFxhfGAI7MYZd9PBZu47A&s=10" class="footer-logo-contact" alt="Telepon">
+                        <span>+62 803 1303 1303</span>
+                    </li>
+                    <li class="contact-item">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlXIP2d6EiA5cVHPFK-SCRhHtuiwsnz9aqnV6XreFx0g&s=10" class="footer-logo-contact" alt="Email">
+                        <span>bagmadeid0313@gmail.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Produk.js"></script>
+</body>
+</html>
